@@ -1,0 +1,27 @@
+.job-card {
+  background-color: #272727;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  list-style-type: none;
+}
+
+.job-link {
+  text-decoration: none;
+  color: white;
+}
+
+.company-logo {
+  width: 60px;
+}
+
+.company-section {
+  display: flex;
+  gap: 15px;
+}
+
+.job-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}

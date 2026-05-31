@@ -1,0 +1,12 @@
+.not-found-container {
+  min-height: 90vh;
+  background-color: #000000;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.not-found-image {
+  width: 300px;
+}

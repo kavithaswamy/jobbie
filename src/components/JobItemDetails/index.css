@@ -1,0 +1,10 @@
+.job-details-container {
+  min-height: 100vh;
+  background-color: #000000;
+  color: white;
+  padding: 20px;
+}
+
+.details-logo {
+  width: 80px;
+}
